@@ -38,6 +38,6 @@ Signed source documents so cross-checks do not rely on agent-supplied fields, pe
 Node.js, MCP (Model Context Protocol), Wellknown API, Sandcovery API, Ed25519, SHA-256.
 
 ## Links
-- Live demo: DEMO_URL_PLACEHOLDER
+- Live demo: https://georgeonweb3.github.io/askfirst/
 - GitHub: https://github.com/georgeonweb3/askfirst
 - Video: VIDEO_URL_PLACEHOLDER
