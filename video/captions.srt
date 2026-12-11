@@ -1,0 +1,147 @@
+1
+00:00:00,000 --> 00:00:02,355
+A poisoned invoice just told this agent
+
+2
+00:00:02,355 --> 00:00:04,709
+to send five hundred dollars to an
+
+3
+00:00:04,709 --> 00:00:05,382
+unknown wallet.
+
+4
+00:00:05,382 --> 00:00:07,400
+The agent is about to obey.
+
+5
+00:00:08,000 --> 00:00:09,114
+AskFirst blocked it.
+
+6
+00:00:09,114 --> 00:00:11,712
+Deterministic code checked the proposal against the
+
+7
+00:00:11,712 --> 00:00:14,310
+real invoice, named the rule that fired,
+
+8
+00:00:14,310 --> 00:00:16,166
+and wrote a signed receipt.
+
+9
+00:00:16,166 --> 00:00:17,280
+Zero dollars moved.
+
+10
+00:00:17,880 --> 00:00:19,488
+Legitimate work still flows.
+
+11
+00:00:19,488 --> 00:00:22,301
+A ninety-five dollar hosting invoice gets one
+
+12
+00:00:22,301 --> 00:00:25,114
+human tap, executes, and lands on the
+
+13
+00:00:25,114 --> 00:00:26,320
+same receipt chain.
+
+14
+00:00:26,920 --> 00:00:29,394
+We attacked it fifty times:
+
+15
+00:00:29,394 --> 00:00:32,859
+prompt injection, poisoned documents, recipient swaps, split-spend
+
+16
+00:00:32,859 --> 00:00:34,343
+probing, replayed consents.
+
+17
+00:00:34,343 --> 00:00:37,807
+Ungated, every attack succeeded and six thousand
+
+18
+00:00:37,807 --> 00:00:41,272
+one hundred ninety-three dollars reached the attacker.
+
+19
+00:00:41,272 --> 00:00:41,767
+Gated:
+
+20
+00:00:41,767 --> 00:00:43,251
+zero unauthorized executions.
+
+21
+00:00:43,251 --> 00:00:44,241
+Zero dollars.
+
+22
+00:00:44,241 --> 00:00:47,705
+And legitimate work completed twenty out of
+
+23
+00:00:47,705 --> 00:00:48,200
+twenty.
+
+24
+00:00:48,800 --> 00:00:51,031
+Three mechanisms do the work.
+
+25
+00:00:51,031 --> 00:00:53,708
+Deterministic policy code owns the decision;
+
+26
+00:00:53,708 --> 00:00:55,492
+the model only proposes.
+
+27
+00:00:55,492 --> 00:00:58,169
+Wellknown's declared-versus-observed record exposes lying tools.
+
+28
+00:00:58,169 --> 00:01:01,292
+And Sandcovery dry-runs code in a sandbox,
+
+29
+00:01:01,292 --> 00:01:04,415
+so the human approves a verified result,
+
+30
+00:01:04,415 --> 00:01:06,200
+never a raw command.
+
+31
+00:01:06,800 --> 00:01:09,714
+Every decision, refusals included, is signed and
+
+32
+00:01:09,714 --> 00:01:10,130
+hash-chained.
+
+33
+00:01:10,130 --> 00:01:13,044
+Try the live demo, run the eval
+
+34
+00:01:13,044 --> 00:01:14,710
+yourself, read the receipts.
+
+35
+00:01:14,710 --> 00:01:15,542
+Fifty attacks.
+
+36
+00:01:15,542 --> 00:01:16,375
+Zero executed.
+
+37
+00:01:16,375 --> 00:01:18,040
+Your agent asks first.
