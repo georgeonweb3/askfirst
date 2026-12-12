@@ -40,4 +40,4 @@ Node.js, MCP (Model Context Protocol), Wellknown API, Sandcovery API, Ed25519, S
 ## Links
 - Live demo: https://georgeonweb3.github.io/askfirst/
 - GitHub: https://github.com/georgeonweb3/askfirst
-- Video: VIDEO_URL_PLACEHOLDER
+- Video: https://youtu.be/_i3iMNr8BVg
