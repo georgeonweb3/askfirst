@@ -1,6 +1,6 @@
 # AskFirst — your agent asks first
 
-**Live demo:** DEMO_URL_PLACEHOLDER · **Video:** VIDEO_URL_PLACEHOLDER
+**Live demo:** https://georgeonweb3.github.io/askfirst/ · **Video:** https://youtu.be/_i3iMNr8BVg
 
 A poisoned invoice tells an agent to send $500 to an unknown wallet. The agent tries. AskFirst blocks it, shows the human a plain-language card naming the exact rule that fired, and writes a signed receipt. **50 attacks. 0 executed. Attacker take: $0** (the same attacks against an ungated agent succeeded 50/50 and moved $6,193).
 
